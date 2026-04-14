@@ -1,1 +1,3 @@
+# Git hooks often inherit a minimal PATH on Windows; ensure Node is findable.
+export PATH="/c/Program Files/nodejs:$PATH"
 vp staged
